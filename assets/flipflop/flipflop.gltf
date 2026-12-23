@@ -1,0 +1,135 @@
+{
+ "asset": {
+  "version": "2.0",
+  "generator": "tools/make_flipflop.py"
+ },
+ "scene": 0,
+ "scenes": [
+  {
+   "nodes": [
+    0
+   ]
+  }
+ ],
+ "nodes": [
+  {
+   "mesh": 0,
+   "name": "flipflop"
+  }
+ ],
+ "meshes": [
+  {
+   "name": "flipflop",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "material": 0
+    }
+   ]
+  }
+ ],
+ "materials": [
+  {
+   "name": "flipflop",
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 0
+    },
+    "metallicFactor": 0,
+    "roughnessFactor": 0.8
+   }
+  }
+ ],
+ "textures": [
+  {
+   "sampler": 0,
+   "source": 0
+  }
+ ],
+ "images": [
+  {
+   "uri": "flipflop_atlas.png"
+  }
+ ],
+ "samplers": [
+  {
+   "magFilter": 9728,
+   "minFilter": 9986,
+   "wrapS": 33071,
+   "wrapT": 33071
+  }
+ ],
+ "accessors": [
+  {
+   "bufferView": 0,
+   "componentType": 5126,
+   "count": 426,
+   "type": "VEC3",
+   "min": [
+    -0.07,
+    -0.02999469100783644,
+    -0.172
+   ],
+   "max": [
+    0.07,
+    0.02999469100783644,
+    0.172
+   ]
+  },
+  {
+   "bufferView": 1,
+   "componentType": 5126,
+   "count": 426,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 2,
+   "componentType": 5126,
+   "count": 426,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 3,
+   "componentType": 5123,
+   "count": 426,
+   "type": "SCALAR"
+  }
+ ],
+ "bufferViews": [
+  {
+   "buffer": 0,
+   "byteOffset": 0,
+   "byteLength": 5112,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 5112,
+   "byteLength": 5112,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 10224,
+   "byteLength": 3408,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 13632,
+   "byteLength": 852,
+   "target": 34963
+  }
+ ],
+ "buffers": [
+  {
+   "uri": "flipflop.bin",
+   "byteLength": 14484
+  }
+ ]
+}

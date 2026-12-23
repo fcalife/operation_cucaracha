@@ -1,0 +1,148 @@
+{
+ "asset": {
+  "version": "2.0",
+  "generator": "tools/make_roach.py"
+ },
+ "scene": 0,
+ "scenes": [
+  {
+   "nodes": [
+    0
+   ]
+  }
+ ],
+ "nodes": [
+  {
+   "mesh": 0,
+   "name": "roach"
+  }
+ ],
+ "meshes": [
+  {
+   "name": "roach",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2,
+      "TEXCOORD_1": 3
+     },
+     "indices": 4,
+     "material": 0
+    }
+   ]
+  }
+ ],
+ "materials": [
+  {
+   "name": "roach",
+   "pbrMetallicRoughness": {
+    "baseColorTexture": {
+     "index": 0
+    },
+    "metallicFactor": 0,
+    "roughnessFactor": 0.7
+   }
+  }
+ ],
+ "textures": [
+  {
+   "sampler": 0,
+   "source": 0
+  }
+ ],
+ "images": [
+  {
+   "uri": "roach_atlas.png"
+  }
+ ],
+ "samplers": [
+  {
+   "magFilter": 9728,
+   "minFilter": 9986,
+   "wrapS": 33071,
+   "wrapT": 33071
+  }
+ ],
+ "accessors": [
+  {
+   "bufferView": 0,
+   "componentType": 5126,
+   "count": 574,
+   "type": "VEC3",
+   "min": [
+    -0.0723465250425429,
+    0.0,
+    -0.108
+   ],
+   "max": [
+    0.0723465250425429,
+    0.09,
+    0.262
+   ]
+  },
+  {
+   "bufferView": 1,
+   "componentType": 5126,
+   "count": 574,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 2,
+   "componentType": 5126,
+   "count": 574,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 3,
+   "componentType": 5126,
+   "count": 574,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 4,
+   "componentType": 5123,
+   "count": 618,
+   "type": "SCALAR"
+  }
+ ],
+ "bufferViews": [
+  {
+   "buffer": 0,
+   "byteOffset": 0,
+   "byteLength": 6888,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 6888,
+   "byteLength": 6888,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 13776,
+   "byteLength": 4592,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 18368,
+   "byteLength": 4592,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 22960,
+   "byteLength": 1236,
+   "target": 34963
+  }
+ ],
+ "buffers": [
+  {
+   "uri": "roach.bin",
+   "byteLength": 24196
+  }
+ ]
+}
